@@ -23,5 +23,6 @@ Each one was a repository of its own; it came here with its whole history (its c
 | [`Eos-Cue-Trigger-M4L`](Eos-Cue-Trigger-M4L) | Fire Eos lighting cues and subs from MIDI clips | PixelStereo/Eos-Cue-Trigger-M4L |
 | [`Eos-Cue-Trigger-Millumin`](Eos-Cue-Trigger-Millumin) | Eos cue trigger for Millumin | PixelStereo/Eos-Cue-Trigger-Millumin |
 
+
 `git log -- <folder>` shows a tool's history. Their tags are prefixed by their folder (`dbap4totalmix/0.1.2`), and the branch
-`Eos-Cue-Trigger-Millumin/wip/cplm-edit` is kept. A folder with a `LICENSE` of its own keeps it; the rest is under the `LICENSE` at the root (GPL-3.0).
+`Eos-Cue-Trigger-Millumin/wip/cplm-edit` is kept.
