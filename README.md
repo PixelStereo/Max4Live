@@ -7,7 +7,6 @@
 - [`afol`](afol): amplitude follower
 - [`noiz`](noiz): white and pink noise generator
 - `pitchbend_send_osc.amxd`: sends the pitch bend over OSC
-- `dev`: experiments with the Live API
 
 ## Tools, a folder each
 
